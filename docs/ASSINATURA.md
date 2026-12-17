@@ -1,56 +1,38 @@
-# Assinatura e cobrança (Asaas)
+# Assinaturas, cobrança e licenciamento
 
-O cliente contrata sozinho em **Configurações → Plano**. O pagamento confirmado renova a
-licença automaticamente; sem pagamento, a empresa fica somente leitura no dia seguinte ao
-"liberado até". Ninguém precisa marcar nada à mão.
+O Gario ERP possui uma estrutura de licenciamento por empresa. Os planos definem limites e módulos disponíveis, e a administração da plataforma pode ajustar a oferta comercial.
 
-## Por que o Asaas
+## Fluxo de cobrança
 
-- Sem mensalidade nem adesão: paga por cobrança recebida (Pix/boleto a partir de
-  R$ 0,99–1,99; cartão com percentual).
-- Assinatura recorrente pronta: ele gera a fatura todo mês, manda o e-mail/SMS de cobrança e
-  avisa o sistema por webhook.
-- Aceita conta de **pessoa física** (CPF) para começar; dá para migrar para CNPJ/MEI depois.
-- Tem ambiente de **sandbox** para testar sem dinheiro de verdade.
+A integração com o **Asaas** foi implementada para apoiar a contratação recorrente e a atualização automática da licença após a confirmação de pagamento.
 
-## Fluxo
-
-```
-Dono escolhe plano ─► Edge Function billing ─► Asaas cria cliente + assinatura ─► abre a fatura
-Asaas confirma pagamento ─► asaas-webhook ─► billing_apply_payment() ─► empresa ativa +1 mês
+```mermaid
+flowchart LR
+  A[Empresa escolhe plano] --> B[Serviço de cobrança]
+  B --> C[Asaas]
+  C --> D[Confirmação por webhook]
+  D --> E[Validação server-side]
+  E --> F[Renovação da licença]
 ```
 
-- O **valor** é calculado no banco (`billing_quote`): plano + empresas adicionais × preço da
-  vaga. O navegador não define preço.
-- Empresas adicionais contratadas viram vagas (`extra_company_slots`): sem pagar, a conta
-  só cria 1 empresa.
-- Avisos repetidos do Asaas são ignorados (`billing_events.id`), e o mesmo pagamento nunca
-  renova duas vezes (`license_payments.provider_ref`).
-- Em teste ou em dia, a 1ª cobrança vence quando o período atual termina; vencido, vence
-  hoje.
+O backend valida os eventos recebidos e aplica a renovação. Eventos repetidos precisam ser tratados de forma idempotente para impedir que um mesmo pagamento seja processado mais de uma vez.
 
-## Configurar (uma vez)
+## Regras de licenciamento
 
-Tudo pelo próprio sistema, em **/admin → Integrações**. Não precisa abrir o Supabase.
+- Os planos podem definir limites de usuários, empresas/filiais e módulos.
+- A disponibilidade de módulos é validada no backend.
+- A avaliação pode liberar módulos para experimentação.
+- A situação da licença influencia as operações permitidas; em situações de vencimento ou suspensão, o acesso operacional pode ser limitado.
+- A administração da plataforma gerencia planos, valores, módulos e condições comerciais.
 
-1. Crie a conta no Asaas. Para testar, use o **sandbox** (sandbox.asaas.com).
-2. No Asaas: Integrações → **Chave de API** → copie.
-3. No sistema: /admin → Integrações → **Ambiente: Teste** → cole a chave → Salvar.
-4. No Asaas: Integrações → **Webhooks** → Adicionar. Cole a **URL do webhook** e o **Token de
-   autenticação** que aparecem na tela de Integrações (o token já vem gerado). Marque os eventos
-   de cobranças e de assinaturas.
-5. Teste: em uma empresa, Configurações → Plano → Assinar. Pague a fatura de teste pelo painel do
-   sandbox e veja a empresa ficar "Em dia" e o "liberado até" avançar 1 mês.
-6. Para cobrar de verdade: troque o ambiente para **Produção**, cole a chave de produção e
-   cadastre o mesmo webhook na conta de produção.
+## Integração e segurança
 
-> As chaves ficam na tabela `platform_integrations`, que só as Edge Functions leem. Se preferir,
-> os segredos `ASAAS_API_KEY`/`ASAAS_BASE_URL`/`ASAAS_WEBHOOK_TOKEN` nas Edge Functions têm
-> prioridade sobre a tela.
+A comunicação com o Asaas é realizada por funções server-side. Chaves de API e tokens de webhook são credenciais privadas e não devem ser colocadas no frontend, em arquivos públicos ou em exemplos com valores reais.
 
-## Preços
+A ativação exige configurar a conta e o ambiente corretos (sandbox ou produção), cadastrar o webhook e validar o ciclo completo de cobrança antes de disponibilizar a contratação.
 
-A migration `20261108000100` colocou preços **sugeridos** nos planos que estavam em zero:
-Inicial R$ 89, Profissional R$ 149, Empresarial R$ 249 e empresa adicional R$ 49. Ajuste em
-**/admin → Planos**. Assinaturas já criadas mantêm o valor até o cliente clicar em
-"Atualizar assinatura".
+## Valores e condições
+
+Preços, limites, período de avaliação e condições comerciais podem mudar e são configuráveis pela administração da plataforma. Esta documentação não fixa valores: consulte o canal comercial para conhecer a oferta vigente.
+
+> O processamento automático depende de integração corretamente configurada e da confirmação válida do provedor. A documentação descreve o fluxo técnico, não constitui garantia de disponibilidade do serviço de pagamento.

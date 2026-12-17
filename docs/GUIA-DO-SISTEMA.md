@@ -1,4 +1,4 @@
-# Guia do sistema
+# Guia de uso do Gario ERP
 
 Como cada parte funciona, para quem vai usar, treinar a equipe ou apresentar a um cliente.
 Dentro do app, o botão **?** no canto de cada tela mostra o mesmo conteúdo com um tour guiado.
@@ -74,9 +74,10 @@ Fila de produção em ordem de chegada. "Iniciar preparo" e "Pronto". Pedidos fi
 - Abre e fecha sozinho pelo horário de funcionamento; mostra taxa de entrega e Pix.
 - O pedido cai na tela de Pedidos na hora. O cliente acompanha por um link e pode **confirmar o
   recebimento**.
-- **WhatsApp grátis:** configure no WhatsApp Business a mensagem de saudação com o link do
-  cardápio. Todo cliente que chamar recebe o link e pede por ele. Para respostas automáticas de
-  status é preciso a API oficial da Meta (paga por mensagem), prevista no roteiro.
+- O sistema possui integração de mensagens por WhatsApp configurável. A automação depende da
+  disponibilidade e da configuração do serviço de integração no ambiente da plataforma.
+- A conexão atualmente documentada utiliza Evolution API, uma integração não oficial. Consulte
+  [WhatsApp dos pedidos](WHATSAPP.md) para entender os limites e riscos antes de habilitá-la.
 
 ## 6. Orçamentos, pré-pedidos e pedidos de venda
 
@@ -218,7 +219,7 @@ campo**. Filtros por área, pessoa e período, e exportação.
 ## 17. Planos, licença e superadmin
 
 - Planos com limites de usuários, filiais e produtos, e módulos incluídos.
-- Avaliação libera todos os módulos. Licença ativa vale até "pago até" + 5 dias; depois, somente
+- A avaliação libera os módulos disponíveis para teste. A licença ativa respeita o período contratado e a tolerância configurada; depois, somente
   leitura (os dados nunca somem).
 - O superadmin (painel **Plataforma**) vê receita recorrente e empresas que precisam de atenção,
   ajusta planos, módulos extras ou bloqueados, "pago até" e libera troca antecipada de cores.

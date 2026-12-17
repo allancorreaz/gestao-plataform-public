@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0E3B2E"/><path d="M18 22h28M18 32h20M18 42h12" stroke="#F4F5F1" stroke-width="5" stroke-linecap="round"/><circle cx="45" cy="42" r="6" fill="#F2B705"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72" role="img" aria-labelledby="title">
+  <title id="title">Gario ERP</title>
+  <rect width="64" height="64" x="4" y="4" rx="16" fill="#0E3B2E"/>
+  <path d="M19 23h32M19 34h24M19 45h15" stroke="#F4F5F1" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="48" cy="45" r="6" fill="#F2B705"/>
+  <text x="82" y="43" fill="#0E3B2E" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Gario</text>
+  <text x="84" y="59" fill="#647067" font-family="Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="3">ERP</text>
+</svg>

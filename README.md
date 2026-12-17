@@ -213,6 +213,7 @@ Para valores, condições e disponibilidade atualizados, consulte o canal comerc
 | [Fiscal](docs/FISCAL.md) | Escopo, validações e pré-requisitos de emissão. |
 | [Assinaturas](docs/ASSINATURA.md) | Conceitos do ciclo de cobrança e licenciamento. |
 | [WhatsApp](docs/WHATSAPP.md) | Recursos e limites da integração de mensagens. |
+| [Histórico público](CHANGELOG.md) | Marcos e atualizações relevantes do produto. |
 
 ## CTRL+3 e contato
 

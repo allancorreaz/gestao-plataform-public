@@ -1,41 +1,30 @@
-# Histórico de versões
+# Histórico público de alterações
 
-## v1.0.0 (2026-11-01)
+Este arquivo registra marcos relevantes do produto. Não substitui o histórico técnico de commits do repositório privado.
 
-Primeira versão completa para venda.
+## Dezembro de 2026 — Identidade Gario ERP e Central de Ajuda pública
 
-### Comercial
+- Consolidação da identidade de produto **Gario ERP** na interface e nos materiais públicos.
+- Atualização da assinatura institucional: **Desenvolvido por CTRL+3**, com identificação de Allan Corrêa e canal de contato.
+- Atualização do WhatsApp comercial para **+55 21 2941-0844** e do e-mail para **contato@ctrl3.com.br**.
+- Central de Ajuda disponibilizada publicamente, com acesso por rotas públicas e conteúdo navegável sem autenticação.
+- Inclusão da documentação técnica da Central de Ajuda: arquitetura client-side, conteúdo versionado, busca local, rotas, publicação e manutenção.
 
-- Orçamento → pré-pedido → pedido de venda → faturamento, com PDF e WhatsApp.
-- Limite de desconto por papel e preço negociado só pela gestão.
-- Ordens de entrega com romaneio e comprovante.
+## Novembro de 2026 — Evolução operacional
 
-### Preços e pagamentos
+- Evolução dos perfis de acesso, com permissões configuráveis por módulo e ação.
+- Implementação de fluxo de liberação de descontos por autorização, com registro de auditoria.
+- Evolução dos módulos comercial, vendas, faturamento, estoque, compras e financeiro.
+- Integração de cobrança recorrente e licenciamento com Asaas.
+- Estrutura de integração de mensagens de pedidos via Evolution API.
+- Ampliação da Central de Ajuda, artigos por módulo e catálogo de erros.
 
-- Composição de custo, markup e margem desejada, reprecificação em massa.
-- Tabelas de preço com ajuste, preço próprio, faixas por quantidade e validade.
-- Cartão por bandeira e parcelamento em até 12x com juros por parcela.
+## Novembro de 2026 — Primeira versão comercial
 
-### Estoque
-
-- Depósitos, endereços, transferências entre depósitos e entre empresas, inventário.
-- Importação e exportação por planilha (.xlsx/.csv).
-
-### Fiscal
-
-- NF-e, NFC-e e NFS-e prontas: emitente, classificação fiscal, validação, fila e cancelamento.
-- Adaptador Focus NFe (Edge Function).
-
-### Experiência
-
-- Painel com comparação, horários de pico, canais e pagamentos.
-- DRE completo com ponto de equilíbrio.
-- Tour guiado com destaque e botão de ajuda.
-- Cores da marca por empresa.
-- Dados de exemplo para os 5 segmentos com ilustrações 3D.
-- Cliente PF/PJ com CEP e CNPJ automáticos.
-
-## v0.1.0 (2026-10-31)
-
-MVP: multiempresa com RLS, PDV, pedidos em tempo real, cozinha, cardápio digital, estoque com
-ficha técnica, financeiro, licenciamento, auditoria e PWA.
+- Núcleo multiempresa com isolamento de dados.
+- PDV, pedidos, cardápio digital, cozinha e estoque.
+- Formação de preços, tabelas comerciais e importação/exportação por planilhas.
+- Orçamentos, pedidos de venda, entregas, depósitos, transferências e inventário.
+- Financeiro, fluxo de caixa e DRE.
+- Estrutura fiscal para NF-e, NFC-e e NFS-e, com validações e adaptador de provedor.
+- Painel, auditoria, PWA e identidade visual configurável por empresa.

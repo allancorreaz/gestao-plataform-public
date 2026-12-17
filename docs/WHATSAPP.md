@@ -1,106 +1,46 @@
-# WhatsApp dos pedidos
+# WhatsApp e comunicação de pedidos
 
-O sistema avisa o cliente em cada etapa do pedido e responde quem manda mensagem com o
-link de pedidos. A conexão usa a **Evolution API** (código aberto, gratuita), que conecta
-o número da loja por QR Code, como o WhatsApp Web.
+O Gario ERP possui uma integração para conectar uma conta de WhatsApp por empresa e apoiar o envio de atualizações relacionadas aos pedidos, além de respostas automáticas previstas no fluxo configurado.
 
-> **Risco que você precisa saber.** É uma conexão **não oficial**: contraria os termos do
-> WhatsApp, e a Meta pode bloquear o número. Para reduzir o risco: use um número só do
-> negócio, não mande mensagem em massa nem para quem nunca falou com a loja, e mantenha os
-> textos curtos. O sistema já espaça os envios (1,2 s) e só responde automaticamente uma vez
-> a cada 12 h por número. Quando houver clientes pagando, a migração para a API oficial
-> (WhatsApp Cloud API) troca só a função de envio.
+## Arquitetura resumida
 
-## Como funciona
+A implementação utiliza uma função server-side para administrar a conexão e receber eventos, uma fila de mensagens no banco e um serviço de integração externo.
 
-```
-Pedido muda de etapa ──► gatilho no banco põe a mensagem em whatsapp_outbox
-                                   │
-pg_cron (a cada minuto) ──► Edge Function whatsapp-hook?mode=cron ──► Evolution API ──► WhatsApp do cliente
-
-Cliente manda mensagem ──► Evolution API ──► whatsapp-hook?token=… ──► responde link / status
+```mermaid
+flowchart TD
+  ORDER[Evento de pedido] --> QUEUE[Fila de mensagens]
+  CRON[Agendador] --> WORKER[Função server-side]
+  QUEUE --> WORKER
+  WORKER --> EVO[Evolution API]
+  EVO --> WA[WhatsApp]
+  WA --> WEBHOOK[Webhook de entrada]
+  WEBHOOK --> HANDLER[Função server-side]
 ```
 
-- **Um servidor da Evolution atende todas as empresas.** Cada empresa tem a sua instância
-  (`gp-<slug>`), criada sozinha quando o dono clica em **Configurações → WhatsApp → Conectar**.
-- Textos, etapas avisadas e resposta automática são configurados por empresa na mesma tela.
+Cada empresa possui configuração própria de conexão e preferências de mensagens. O processamento é feito no backend; credenciais não devem ser expostas no navegador.
 
-## 1. Subir a Evolution API de graça (Oracle Cloud Free)
+## Atenção: integração não oficial
 
-Você já tem conta na Oracle. Use uma VM **Always Free** (Ampere A1, Ubuntu). Na VM:
+A Evolution API conecta-se ao WhatsApp por um mecanismo não oficial. Isso pode contrariar os termos e políticas da plataforma e gerar instabilidade, desconexão ou restrições/bloqueio do número.
 
-```bash
-sudo apt update && sudo apt install -y docker.io docker-compose-plugin
-mkdir evolution && cd evolution
-```
+Antes de habilitar:
 
-Crie `docker-compose.yml` (confira a versão estável atual em
-github.com/EvolutionAPI/evolution-api antes de subir):
+- Avalie o risco para o número comercial.
+- Utilize um número dedicado ao negócio.
+- Respeite consentimento, privacidade e solicitações de interrupção de mensagens.
+- Evite disparos em massa, spam e contatos não solicitados.
+- Monitore falhas, desconexões e a fila de mensagens.
 
-```yaml
-services:
-  evolution:
-    image: evoapicloud/evolution-api:latest
-    restart: always
-    ports: ['8080:8080']
-    environment:
-      SERVER_URL: https://zap.seudominio.com.br
-      AUTHENTICATION_API_KEY: TROQUE-POR-UMA-CHAVE-LONGA
-      DATABASE_PROVIDER: postgresql
-      DATABASE_CONNECTION_URI: postgresql://evo:evo@postgres:5432/evolution
-      CACHE_REDIS_ENABLED: 'true'
-      CACHE_REDIS_URI: redis://redis:6379/1
-    depends_on: [postgres, redis]
-  postgres:
-    image: postgres:16
-    restart: always
-    environment: { POSTGRES_USER: evo, POSTGRES_PASSWORD: evo, POSTGRES_DB: evolution }
-    volumes: ['pg:/var/lib/postgresql/data']
-  redis:
-    image: redis:7
-    restart: always
-  caddy:
-    image: caddy:2
-    restart: always
-    ports: ['80:80', '443:443']
-    command: caddy reverse-proxy --from zap.seudominio.com.br --to evolution:8080
-    volumes: ['caddy:/data']
-volumes: { pg: {}, caddy: {} }
-```
+A CTRL+3 não recomenda tratar essa integração como equivalente à API oficial da Meta.
 
-```bash
-sudo docker compose up -d
-```
+## Configuração
 
-- Aponte `zap.seudominio.com.br` (registro A) para o IP público da VM. O Caddy gera o HTTPS
-  sozinho.
-- Libere as portas 80 e 443 na **Security List** da VCN da Oracle e no firewall da VM
-  (`sudo iptables -I INPUT -p tcp -m multiport --dports 80,443 -j ACCEPT`).
+A conexão depende de um servidor Evolution API acessível, credenciais privadas, webhook e agendamento do processamento da fila. Esses componentes devem ser configurados por um administrador autorizado no ambiente de infraestrutura.
 
-## 2. Informar o servidor no sistema
+Este repositório público não publica chaves, tokens, endereços internos ou arquivos de configuração operacional. Consulte a documentação técnica privada e os responsáveis pela implantação para procedimentos de provisionamento.
 
-Em **/admin → Integrações → WhatsApp**: cole o endereço (`https://zap.seudominio.com.br`) e a
-chave `AUTHENTICATION_API_KEY` do compose. O token do webhook e o código do envio automático já
-foram gerados e são usados sozinhos.
+## Estado e limitações
 
-## 3. Envio automático
+A disponibilidade do envio automático depende de todos os componentes estarem configurados e saudáveis: banco, agendador, função server-side, serviço Evolution e conexão do número.
 
-Já está agendado: o banco chama a função `whatsapp-hook` a cada minuto
-(`supabase/ops/whatsapp-cron.sql`). Enquanto o servidor não estiver informado, a função só
-responde "não configurado" e nada é enviado.
-
-## 4. Usar
-
-1. Configurações → WhatsApp → **Conectar (QR Code)** → no celular: Aparelhos conectados →
-   Conectar aparelho.
-2. **Verificar conexão** → **Enviar teste**.
-3. Ligue **Mensagens automáticas**, escolha as etapas e salve.
-
-## Problemas comuns
-
-| Sintoma                                      | Causa provável                                        |
-| -------------------------------------------- | ----------------------------------------------------- |
-| "Servidor do WhatsApp ainda não configurado" | faltam os segredos `EVOLUTION_*`                      |
-| Mensagens ficam "Na fila"                    | cron não agendado, ou WhatsApp desconectado           |
-| "Falhou" com erro 401                        | `EVOLUTION_API_KEY` diferente da chave do servidor    |
-| Não responde quem manda mensagem             | webhook sem o token certo: clique em Conectar de novo |
+A API oficial WhatsApp Business Platform / Cloud API é uma alternativa para uma integração alinhada ao ecossistema oficial da Meta, mas requer configuração, aprovação e custos conforme as políticas vigentes.

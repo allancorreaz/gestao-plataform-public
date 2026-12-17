@@ -1,319 +1,228 @@
 <div align="center">
 
-<img src="docs/img/logo.svg" width="80" alt="" />
+<img src="docs/img/logo.svg" width="80" alt="Gario ERP" />
 
-# Gestão Platform
+# Gario ERP
 
-### O sistema de gestão que fala a língua do pequeno negócio.
+### Gestão integrada para pequenos negócios.
 
-ERP **multiempresa**, **modular** e **mobile-first** para lanchonetes, lojas, depósitos de material
-de construção, prestadores de serviço e comércio em geral. Um único núcleo, com vocabulário,
-menu e cores de cada segmento.
+ERP SaaS **multiempresa**, **modular** e **multissegmento** para alimentação, varejo, materiais de construção, prestadores de serviço e comércio em geral. Um núcleo compartilhado adapta menus, termos e identidade visual ao segmento de cada empresa.
 
-[![Ver o app](https://img.shields.io/badge/▶%20ver%20o%20app-gestao--plataform.pages.dev-ff6b35?style=for-the-badge)](https://gestao-plataform.pages.dev)
+[![Acessar o Gario](https://img.shields.io/badge/▶%20acessar%20o%20Gario-gestao--plataform.pages.dev-0E3B2E?style=for-the-badge)](https://gestao-plataform.pages.dev)
+[![CTRL+3](https://img.shields.io/badge/desenvolvido%20por-CTRL%2B3-111827?style=for-the-badge)](https://ctrl3.com.br)
 
-![Versão](https://img.shields.io/badge/versão-1.0.0-111827)
-![Testes](https://img.shields.io/badge/testes-83%20passando-0e9f6e)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-RLS-4169e1?logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Edge%20Functions-3ecf8e?logo=supabase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Backend-3ecf8e?logo=supabase&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-Pages-f38020?logo=cloudflare&logoColor=white)
-![Custo](https://img.shields.io/badge/infra-R%24%200%2Fmês-ffd84d)
 
-<img src="docs/img/painel.png" alt="Painel do sistema" width="100%" />
+<img src="docs/img/painel.png" alt="Painel do Gario ERP" width="100%" />
 
 </div>
 
-> **Repositório vitrine.** Aqui estão a apresentação, a documentação e as imagens do produto.
-> O código-fonte é privado. Quer ver funcionando ou conversar sobre o projeto?
-> Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/allandemelocorrea-45875016a) ou abra uma
-> [issue](https://github.com/allancorreaz/gestao-plataform-public/issues).
+> **Documentação pública do produto.** Este repositório reúne apresentação, guias, arquitetura em nível técnico e imagens demonstrativas. O código-fonte e as configurações privadas de produção não fazem parte deste repositório.
 
 ---
 
 ## Sumário
 
-- [Por que existe](#por-que-existe)
-- [Destaques](#destaques)
-- [Telas](#telas)
-- [Tudo o que o sistema faz](#tudo-o-que-o-sistema-faz)
-- [Segmentos](#segmentos)
+- [Sobre o Gario](#sobre-o-gario)
+- [O que o sistema oferece](#o-que-o-sistema-oferece)
+- [Segmentos atendidos](#segmentos-atendidos)
+- [Experiência e telas](#experiência-e-telas)
 - [Arquitetura](#arquitetura)
-- [Stack](#stack)
-- [Segurança](#segurança)
-- [Qualidade e testes](#qualidade-e-testes)
-- [Infraestrutura a custo zero](#infraestrutura-a-custo-zero)
-- [Ilustrações 3D](#ilustrações-3d)
-- [Planos](#planos)
-- [Roteiro](#roteiro)
-- [Documentação](#documentação)
-- [Autor](#autor)
+- [Tecnologias](#tecnologias)
+- [Multiempresa e segurança](#multiempresa-e-segurança)
+- [Módulos](#módulos)
+- [Integrações](#integrações)
+- [Fiscal](#fiscal)
+- [Central de Ajuda](#central-de-ajuda)
+- [Planos e licenciamento](#planos-e-licenciamento)
+- [Documentação técnica](#documentação-técnica)
+- [CTRL+3 e contato](#ctrl3-e-contato)
 
 ---
 
-## Por que existe
+## Sobre o Gario
 
-Pequenos negócios costumam escolher entre **planilha + caderno** ou um **ERP caro e complicado**,
-feito para indústria. O Gestão Platform é o meio do caminho: entra funcionando no primeiro dia,
-com dados de exemplo do próprio segmento, e cresce junto, liberando módulos quando o negócio
-precisa.
+O Gario ERP foi concebido para organizar a operação de pequenos negócios sem impor a complexidade de sistemas voltados a grandes indústrias. Reúne vendas, estoque, compras, financeiro, gestão comercial, atendimento e rotinas administrativas em uma plataforma web.
 
-**Uma venda registrada uma vez atualiza tudo:** estoque (pela ficha técnica), financeiro (com a
-taxa e o prazo da maquininha), painel, DRE e auditoria.
+A proposta é reduzir retrabalho: uma operação registrada no sistema alimenta os módulos relacionados. A conclusão de uma venda, por exemplo, pode refletir no estoque, no financeiro, nos indicadores e na auditoria conforme as regras configuradas para a empresa.
 
-## Destaques
+O produto utiliza uma arquitetura única com módulos e experiências ajustados ao contexto de cada segmento.
 
-|     | Recurso                         | Em uma frase                                                                                    |
-| --- | ------------------------------- | ----------------------------------------------------------------------------------------------- |
-| 🍔  | **Cardápio digital com QR**     | O cliente pede pelo celular, e o pedido cai na cozinha em tempo real.                           |
-| 💰  | **Formação de preço**           | Custo + frete + impostos → markup ou margem desejada → preço sugerido e reprecificação em massa. |
-| 📄  | **Orçamento → pedido → nota**   | Fluxo comercial completo com PDF, WhatsApp, limite de desconto e reserva de estoque.             |
-| 📦  | **Estoque com WMS**             | Depósitos, endereços, transferências entre empresas, inventário e rastreio de cada movimento.    |
-| 🧾  | **Fiscal pronto**               | NF-e, NFC-e e NFS-e validadas antes do envio, com numeração sem buracos.                         |
-| 💳  | **12x por bandeira**            | Taxa, juros por parcela e prazo de recebimento configurados por bandeira de cartão.              |
-| 📊  | **Painel + DRE**                | Comparação com o período anterior, horários de pico, canais e ponto de equilíbrio.               |
-| 🎨  | **A marca do cliente**          | Cada empresa escolhe suas cores; o sistema inteiro e o cardápio se adaptam.                      |
-| 🧭  | **Tour guiado e "?" no menu**   | Cada item do menu explica para que serve; o tour destaca item por item e cada tela.             |
-| 💬  | **WhatsApp automático**         | Avisa o cliente em cada etapa do pedido e responde quem chama com o link de pedidos.            |
-| 🧾  | **Comprovante não fiscal**      | 80 mm, 58 mm ou A4, vias, cabeçalho e rodapé próprios, 2ª via e impressão ao concluir.          |
-| 🔁  | **Assinatura automática**       | Cobrança recorrente pelo Asaas: pagou, renovou sozinho; não pagou, fica só leitura.             |
+## O que o sistema oferece
 
-## Telas
+| Área | Recursos |
+| --- | --- |
+| **Vendas e PDV** | Registro de vendas, pedidos, adicionais, tabelas de preço, formas de pagamento, caixa e impressão de comprovantes. |
+| **Comercial** | Orçamentos, pré-pedidos, pedidos de venda, negociação controlada por permissões, documentos em PDF e reserva de estoque. |
+| **Estoque e compras** | Produtos, ficha técnica, custo médio, compras, saldos, depósitos, endereçamento, inventário e transferências. |
+| **Preços** | Composição de custos, cálculo por markup ou margem desejada, tabelas comerciais e atualização de preços. |
+| **Financeiro** | Contas a pagar e receber, baixas, fluxo de caixa, taxas de pagamento e demonstrativo de resultado (DRE). |
+| **Entregas** | Ordens de entrega, romaneios, etapas operacionais, responsável e informações para acompanhamento. |
+| **Fiscal** | Cadastro fiscal, classificação de produtos/serviços, validações e preparação de documentos NF-e, NFC-e e NFS-e. A emissão em produção depende da ativação e configuração do provedor para cada operação. |
+| **Cadastros** | Clientes, fornecedores, produtos, serviços, equipe e dados da empresa. |
+| **Gestão e controle** | Painéis, relatórios, auditoria, perfis de acesso, regras operacionais e licenciamento. |
+| **Experiência** | Interface responsiva, PWA instalável, temas por empresa, tours guiados e Central de Ajuda. |
 
-| Painel                                         | Produtos com ilustrações 3D                        |
-| ---------------------------------------------- | -------------------------------------------------- |
+## Segmentos atendidos
+
+O Gario compartilha o mesmo núcleo de negócio e adapta vocabulário, navegação e recursos apresentados:
+
+| Segmento | Exemplos de uso |
+| --- | --- |
+| **Alimentação** | Pedidos, mesas, cardápio digital, cozinha, ficha técnica e entregas. |
+| **Varejo** | PDV, produtos, clientes, estoque, tabelas de preço e pagamentos. |
+| **Material de construção** | Orçamentos, pedidos de venda, depósitos, endereçamento e entregas. |
+| **Serviços** | Atendimentos, clientes, orçamentos e rotinas financeiras/fiscais aplicáveis. |
+| **Comércio em geral** | Operação comercial e administrativa com módulos conforme a necessidade. |
+
+## Experiência e telas
+
+| Painel | Produtos e estoque |
+| --- | --- |
 | <img src="docs/img/painel.png" alt="Painel" /> | <img src="docs/img/produtos.png" alt="Produtos" /> |
-| **Formação de preço**                          | **Orçamento (material de construção)**             |
-| <img src="docs/img/precos.png" alt="Preços" /> | <img src="docs/img/orcamento.png" alt="Orçamento" /> |
+| **Formação de preço** | **Orçamento** |
+| <img src="docs/img/precos.png" alt="Formação de preço" /> | <img src="docs/img/orcamento.png" alt="Orçamento" /> |
 
-<table>
-<tr>
-<td width="300"><img src="docs/img/cardapio.png" alt="Cardápio digital no celular" width="300" /></td>
-<td>
+<p align="center"><img src="docs/img/cardapio.png" alt="Cardápio digital" width="300" /></p>
 
-### Cardápio digital
-
-- Link e **QR Code por mesa**
-- Pedido **sem cadastro**
-- Horário de funcionamento automático
-- **Pix copia e cola** com QR Code
-- "Meus pedidos" e "Pedir de novo"
-- Nas **cores da marca** do estabelecimento
-- Limite antiabuso por telefone
-
-</td>
-</tr>
-</table>
-
-<p align="center"><img src="docs/img/landing.png" alt="Página inicial" width="100%" /></p>
-
-> Todas as capturas usam **dados fictícios**, geradas automaticamente com Playwright e um banco
-> simulado.
-
-## Tudo o que o sistema faz
-
-| Área                 | Recursos                                                                                                                                                                         |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Vendas**           | PDV com busca, adicionais e tabela de preço · quadro de pedidos em tempo real com filtros e atrasos · agenda com responsável · linha do tempo de cada pedido · cozinha (KDS) · devolução e troca com crédito · comprovante não fiscal |
-| **WhatsApp**         | Conexão por QR Code (Evolution API) · aviso por etapa com textos editáveis · resposta automática com o link de pedidos · "status" do último pedido · fila com novas tentativas     |
-| **Cardápio digital** | QR por mesa · pedido sem conta · horário de funcionamento · Pix com QR · "Pedir de novo" · cores da marca                                                                       |
-| **Comercial**        | Orçamento → pré-pedido → pedido de venda → faturamento · negociação de preço só pela gestão · limite de desconto por papel · PDF A4 · reserva de estoque                          |
-| **Entregas**         | Ordem de entrega a partir da venda · romaneio com assinatura · etapas (carregando, em rota, entregue) · valor a cobrar · link do mapa                                            |
-| **Preços**           | Composição de custo (compra, frete, IPI/ST, outros) · markup ou margem (markup divisor) · reprecificação em massa · tabelas com ajuste %, preço próprio, faixas e validade         |
-| **Pagamentos**       | Formas com taxa e prazo · cartão por bandeira · até 12x com "sem juros até" e juros por parcela · crédito do cliente                                                             |
-| **Estoque e WMS**    | Ficha técnica · custo médio · saldo, reservado e previsto · compras · depósitos e endereços · transferências entre depósitos, filiais e empresas · inventário · movimentações     |
-| **Planilhas**        | Modelo .xlsx com instruções · importação de produtos, preços, custos, estoque e fiscal · exportação · erro por linha sem travar o resto                                           |
-| **Financeiro**       | A pagar e a receber com valor líquido · baixas · fluxo de caixa · **DRE** com análise vertical, comparação e ponto de equilíbrio                                                 |
-| **Fiscal**           | Emitente com consulta de CNPJ · NCM, CEST, CFOP, CST/CSOSN · NF-e, NFC-e e NFS-e validadas contra rejeições comuns · fila e cancelamento · integração com provedor (Focus NFe)  |
-| **Cadastros**        | Clientes PF/PJ com IE e regime tributário · **CEP e CNPJ preenchem sozinhos** · fornecedores · equipe por convite com papéis                                                     |
-| **Gestão**           | Auditoria de tudo com antes/depois · licenciamento por plano e módulo · teste de 7 dias · empresa adicional só com assinatura                                                     |
-| **Assinaturas**      | Cobrança recorrente no Asaas (Pix, boleto ou cartão) · webhook idempotente renova a licença · painel do superadmin com MRR, vencimentos, atrasos e exportação · integrações configuradas pela tela |
-| **Experiência**      | "?" explicativo em cada item do menu · tour com destaque item por item · central de ajuda · cores da marca · PWA instalável · dados de exemplo por segmento                      |
-
-## Segmentos
-
-O mesmo banco e as mesmas telas, com a linguagem de cada negócio:
-
-| Segmento                   | Chama a venda de | Ênfase                                                     |
-| -------------------------- | ---------------- | ---------------------------------------------------------- |
-| 🍔 Lanchonete / restaurante | Pedido           | Cardápio digital, cozinha, adicionais, ficha técnica       |
-| 👕 Loja / varejo            | Venda            | PDV, grade de produtos, crediário, tabelas de preço        |
-| 🧱 Material de construção   | Pedido           | Orçamento, entrega com romaneio, venda por quantidade, WMS |
-| 🛠️ Prestador de serviço     | Atendimento      | Orçamento, NFS-e, agenda de atendimento                    |
-| 🏪 Comércio em geral        | Venda            | O essencial de tudo                                        |
+As imagens demonstrativas utilizam dados fictícios. Não representam dados de clientes ou ambientes reais.
 
 ## Arquitetura
 
+O Gario é implementado como um **monólito modular**: uma aplicação web organizada por domínios funcionais, com backend PostgreSQL e serviços gerenciados. Essa abordagem mantém a operação e a implantação simples sem misturar as responsabilidades internas dos módulos.
+
 ```mermaid
 flowchart LR
-  subgraph Navegador
-    A[App React / PWA]
-    M[Cardápio público]
-  end
-  subgraph Supabase
-    B[(PostgreSQL<br/>+ RLS)]
-    R[Realtime]
-    S[Storage]
-    F[Edge Function<br/>fiscal-emit]
-  end
-  A -->|supabase-js| B
-  M -->|RPC anônima com limite| B
-  B --- R --> A
-  B --- S
-  F --> B
-  F -->|HTTPS| P[Provedor fiscal]
-  G[GitHub Actions] -->|migrations| B
-  G -->|build| C[Cloudflare Pages]
-  C --> A
+  U[Usuário / Navegador] --> WEB[React SPA / PWA]
+  WEB -->|Supabase client| API[Supabase APIs]
+  WEB -->|RPC| DB[(PostgreSQL)]
+  API --> DB
+  DB --> RLS[Políticas RLS]
+  DB --> RT[Realtime]
+  WEB --> ST[Supabase Storage]
+  EF[Edge Functions] --> DB
+  EF -->|HTTPS quando configurado| EXT[Provedores externos]
+  GH[GitHub Actions] -->|validação e migrations| DB
+  GH -->|build e publicação| CF[Cloudflare Pages]
+  CF --> WEB
 ```
 
-**Decisões que fazem a diferença:**
+### Organização por camadas
 
-- **Regra de negócio no banco.** Preço, estoque, financeiro, status, numeração fiscal e limites
-  de desconto vivem em funções PostgreSQL `SECURITY DEFINER`. O navegador nunca define um preço
-  nem um saldo: mesmo que alguém altere o front, o banco recusa.
-- **Tudo vira movimentação.** O estoque só muda por movimentos (com depósito e endereço) e o
-  dinheiro só por lançamentos. Nada é sobrescrito: há histórico completo e auditável.
-- **Modelo híbrido de segmentos.** Um arquivo de configuração define vocabulário, menu e cor por
-  segmento; banco e rotas são compartilhados. Novo segmento = configuração, não reescrita.
-- **Idempotência.** Pedidos aceitam chave de idempotência: clique duplo não duplica venda.
-- **Módulos por empresa.** Cada módulo é ligado pelo plano e conferido no banco, não só no menu.
+- **Interface:** React, rotas, componentes, formulários e experiência responsiva.
+- **Domínios:** módulos separados por responsabilidade, como vendas, produtos, estoque, financeiro, fiscal e administração.
+- **Serviços de aplicação:** camada de acesso aos dados e integração com os serviços do backend.
+- **Banco de dados:** PostgreSQL, migrations versionadas, funções SQL e políticas de segurança.
+- **Funções server-side:** Supabase Edge Functions para operações que precisam de execução no servidor e comunicação com provedores.
+- **Entrega:** pipeline de validação e build; frontend distribuído pelo Cloudflare Pages.
 
-Mais detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
+Mais detalhes: [Arquitetura do sistema](docs/ARQUITETURA.md).
 
-## Stack
+## Tecnologias
 
-| Camada             | Tecnologia                                                                  |
-| ------------------ | --------------------------------------------------------------------------- |
-| Interface          | **React 19** · **TypeScript strict** · Vite 8 · React Router 7               |
-| Estilo             | **Tailwind CSS v4** · componentes no padrão shadcn/ui (Radix) · lucide-react |
-| Estado de servidor | **TanStack Query**                                                          |
-| Formulários        | React Hook Form + **Zod**                                                   |
-| Gráficos           | Recharts                                                                    |
-| Tour guiado        | driver.js                                                                   |
-| Planilhas          | read-excel-file · write-excel-file                                          |
-| Banco              | **PostgreSQL** (Supabase) com Row Level Security e PL/pgSQL                 |
-| Auth / Realtime    | Supabase Auth · Supabase Realtime                                           |
-| Funções            | Supabase Edge Functions (Deno)                                              |
-| Hospedagem         | Cloudflare Pages (CDN global)                                               |
-| CI/CD              | GitHub Actions: lint, tipos, testes, build, migrations, backup              |
-| Testes             | Vitest · **PGlite** (Postgres em memória) · Playwright (capturas)           |
-| APIs públicas      | ViaCEP · BrasilAPI (CNPJ)                                                   |
+| Camada | Tecnologias |
+| --- | --- |
+| Frontend | React 19, TypeScript, Vite 8 |
+| Interface | Tailwind CSS v4, componentes no padrão shadcn/ui e lucide-react |
+| Estado e dados | TanStack Query, React Router |
+| Formulários e validação | React Hook Form e Zod |
+| Banco de dados | PostgreSQL gerenciado pelo Supabase |
+| Segurança de dados | Row Level Security (RLS), funções SQL e triggers |
+| Backend gerenciado | Supabase Auth, Realtime, Storage e Edge Functions |
+| Hospedagem web | Cloudflare Pages |
+| CI/CD | GitHub Actions |
+| Testes | Vitest e PGlite; Playwright para automação de navegador e capturas |
 
-## Segurança
+## Multiempresa e segurança
 
-- **Isolamento total entre empresas** por Row Level Security em todas as tabelas.
-- **Seis papéis** (proprietário, administrador, gerente, caixa, cozinha, atendente); cada função
-  do banco confere o papel antes de agir.
-- **Colunas protegidas:** plano, status, cores da marca e numeração fiscal não aceitam alteração
-  direta.
-- **Credencial fiscal só de escrita:** o token do provedor é gravado, mas ninguém o lê de volta.
-- **Cardápio público** limitado a funções específicas, com antiabuso.
-- **Auditoria** de inserções, alterações e exclusões com antes, depois e autor.
-- **Licença operacional:** fora do período pago (+ tolerância), o sistema fica somente leitura.
+O sistema foi estruturado para atender várias empresas com separação lógica dos dados.
 
-## Qualidade e testes
+- **Isolamento por empresa:** políticas RLS controlam o acesso aos registros vinculados a cada empresa.
+- **Vínculo e permissões:** usuários podem participar de empresas com perfis e permissões diferentes.
+- **Autorização no backend:** regras importantes são verificadas no banco; ocultar um botão na interface não é considerado controle de segurança suficiente.
+- **Integridade operacional:** funções e triggers protegem transições, saldos e relacionamentos entre registros.
+- **Auditoria:** operações relevantes registram autoria e histórico de alterações.
+- **Credenciais:** segredos de provedores devem permanecer no ambiente server-side; não são publicados neste repositório.
 
-**83 testes automatizados** rodam em segundos, sem servidor, inclusive os do banco: as migrations
-são aplicadas num **PostgreSQL em memória (PGlite)** e as regras são testadas de verdade.
+A segurança efetiva depende da manutenção das políticas, funções, permissões e configurações do ambiente de produção.
 
-- Isolamento entre empresas e permissões por papel
-- Preço calculado pelo servidor e idempotência
-- Estoque e financeiro na conclusão da venda, devoluções, compras
-- Tabelas de preço, parcelamento por bandeira, importação de planilha
-- Transferência entre empresas, inventário, orçamento → venda, entregas
-- Validações fiscais e numeração
-- Dados de exemplo dos 5 segmentos
-- Cálculo do DRE, formação de preço, CPF/CNPJ
+## Módulos
 
-Toda alteração passa por **lint + formatação + tipos + testes + build** no CI, e as migrations
-são aplicadas automaticamente ao entrar na `main`.
+Os módulos são organizados por domínio e podem ser disponibilizados conforme o plano e as permissões da empresa:
 
-## Infraestrutura a custo zero
+- Painel e indicadores
+- Vendas, PDV e pedidos
+- Cozinha e cardápio digital
+- Produtos, serviços e clientes
+- Preços e tabelas comerciais
+- Estoque, compras, depósitos e inventário
+- Orçamentos, pedidos de venda e entregas
+- Financeiro, fluxo de caixa e DRE
+- Fiscal
+- Equipe, perfis, configurações e auditoria
+- Administração da plataforma
+- Central de Ajuda
 
-| Serviço          | Plano | Uso                                               |
-| ---------------- | ----- | ------------------------------------------------- |
-| Supabase         | Free  | Banco, autenticação, realtime, storage            |
-| Cloudflare Pages | Free  | Frontend com CDN e preview por branch             |
-| GitHub Actions   | Free  | CI, migrations, backup semanal, keep-alive diário |
+A disponibilidade pode variar de acordo com o plano contratado, a configuração da empresa e o segmento.
 
-## Ilustrações 3D
+## Integrações
 
-Os dados de exemplo de cada segmento vêm com **ilustrações 3D geradas por código** (SVG com
-gradientes, luz e sombra), leves e sem direitos de terceiros:
+O produto utiliza integrações externas para complementar serviços específicos. A disponibilidade depende da configuração e das credenciais válidas no ambiente de cada implantação.
 
-|   |   |   |   |   |   |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| <img src="docs/ilustracoes/acai.svg" width="84" alt="acai" /><br/><sub>acai</sub> | <img src="docs/ilustracoes/areia.svg" width="84" alt="areia" /><br/><sub>areia</sub> | <img src="docs/ilustracoes/argamassa.svg" width="84" alt="argamassa" /><br/><sub>argamassa</sub> | <img src="docs/ilustracoes/batata-frita.svg" width="84" alt="batata-frita" /><br/><sub>batata frita</sub> | <img src="docs/ilustracoes/bone.svg" width="84" alt="bone" /><br/><sub>bone</sub> | <img src="docs/ilustracoes/brita.svg" width="84" alt="brita" /><br/><sub>brita</sub> |
-| <img src="docs/ilustracoes/brownie.svg" width="84" alt="brownie" /><br/><sub>brownie</sub> | <img src="docs/ilustracoes/caderno.svg" width="84" alt="caderno" /><br/><sub>caderno</sub> | <img src="docs/ilustracoes/cafe.svg" width="84" alt="cafe" /><br/><sub>cafe</sub> | <img src="docs/ilustracoes/calca-jeans.svg" width="84" alt="calca-jeans" /><br/><sub>calca jeans</sub> | <img src="docs/ilustracoes/camiseta-azul.svg" width="84" alt="camiseta-azul" /><br/><sub>camiseta azul</sub> | <img src="docs/ilustracoes/camiseta-preta.svg" width="84" alt="camiseta-preta" /><br/><sub>camiseta preta</sub> |
-| <img src="docs/ilustracoes/caneta.svg" width="84" alt="caneta" /><br/><sub>caneta</sub> | <img src="docs/ilustracoes/cano-pvc.svg" width="84" alt="cano-pvc" /><br/><sub>cano pvc</sub> | <img src="docs/ilustracoes/chave.svg" width="84" alt="chave" /><br/><sub>chave</sub> | <img src="docs/ilustracoes/cimento.svg" width="84" alt="cimento" /><br/><sub>cimento</sub> | <img src="docs/ilustracoes/fone.svg" width="84" alt="fone" /><br/><sub>fone</sub> | <img src="docs/ilustracoes/furadeira.svg" width="84" alt="furadeira" /><br/><sub>furadeira</sub> |
-| <img src="docs/ilustracoes/garrafa.svg" width="84" alt="garrafa" /><br/><sub>garrafa</sub> | <img src="docs/ilustracoes/lampada.svg" width="84" alt="lampada" /><br/><sub>lampada</sub> | <img src="docs/ilustracoes/meia.svg" width="84" alt="meia" /><br/><sub>meia</sub> | <img src="docs/ilustracoes/mochila.svg" width="84" alt="mochila" /><br/><sub>mochila</sub> | <img src="docs/ilustracoes/prancheta.svg" width="84" alt="prancheta" /><br/><sub>prancheta</sub> | <img src="docs/ilustracoes/refrigerante.svg" width="84" alt="refrigerante" /><br/><sub>refrigerante</sub> |
-| <img src="docs/ilustracoes/rolo-pintura.svg" width="84" alt="rolo-pintura" /><br/><sub>rolo pintura</sub> | <img src="docs/ilustracoes/telha.svg" width="84" alt="telha" /><br/><sub>telha</sub> | <img src="docs/ilustracoes/tesoura.svg" width="84" alt="tesoura" /><br/><sub>tesoura</sub> | <img src="docs/ilustracoes/tijolo.svg" width="84" alt="tijolo" /><br/><sub>tijolo</sub> | <img src="docs/ilustracoes/tinta.svg" width="84" alt="tinta" /><br/><sub>tinta</sub> | <img src="docs/ilustracoes/vergalhao.svg" width="84" alt="vergalhao" /><br/><sub>vergalhao</sub> |
-| <img src="docs/ilustracoes/x-bacon.svg" width="84" alt="x-bacon" /><br/><sub>x bacon</sub> | <img src="docs/ilustracoes/x-burger.svg" width="84" alt="x-burger" /><br/><sub>x burger</sub> | <img src="docs/ilustracoes/x-salada.svg" width="84" alt="x-salada" /><br/><sub>x salada</sub> |  |  |  |
+| Serviço / tecnologia | Finalidade |
+| --- | --- |
+| **Supabase** | Banco de dados, autenticação, armazenamento, funções e atualizações em tempo real. |
+| **Cloudflare Pages** | Hospedagem e distribuição do frontend. |
+| **Asaas** | Integração de cobrança e assinatura da plataforma, quando habilitada. |
+| **Focus NFe** | Adaptador previsto para comunicação de emissão fiscal. A ativação em produção exige configuração e homologação. |
+| **ViaCEP** | Consulta de endereços por CEP. |
+| **BrasilAPI** | Consulta de dados cadastrais de CNPJ. |
+| **GitHub Actions** | Automação de validações e rotinas de entrega. |
 
-## Planos
+## Fiscal
 
-Todos começam com **7 dias grátis, com tudo liberado**. Depois, a assinatura é mensal e cobrada
-automaticamente. Os valores e módulos são editados pelo superadmin e aparecem na hora na página
-inicial, que traz um comparativo item por item.
+O módulo fiscal organiza dados do emitente, destinatários, itens, classificação tributária e validações antes da transmissão. O escopo contempla NF-e, NFC-e e NFS-e.
 
-|                                                                       | Inicial  | Profissional | Empresarial |
-| --------------------------------------------------------------------- | :------: | :----------: | :---------: |
-| **Mensalidade**                                                       | R$ 89    | R$ 149       | R$ 249      |
-| Usuários / filiais                                                    | 3 / 1    | 10 / 2       | 50 / 10     |
-| Painel, pedidos e caixa, produtos, clientes, estoque, financeiro e DRE | ✓        | ✓            | ✓           |
-| Cardápio/catálogo digital, cozinha, orçamentos e entregas             | ✓        | ✓            | ✓           |
-| Notas fiscais e auditoria                                             | ✓        | ✓            | ✓           |
-| Fornecedores, relatórios e fidelidade                                 |          | ✓            | ✓           |
-| Depósitos (WMS) e transferências entre empresas                       |          |              | ✓           |
-| Empresa adicional                                                     | R$ 49/mês | R$ 49/mês   | R$ 49/mês   |
+**Importante:** possuir telas, estrutura de dados e validações fiscais não significa que a emissão esteja automaticamente habilitada para qualquer empresa. A operação real depende de certificado digital, credenciais, parâmetros tributários, provedor, ambiente de homologação e autorização dos órgãos competentes. A classificação fiscal deve ser confirmada pelo responsável contábil/fiscal da empresa.
 
-## Roteiro
+Consulte [Documentação fiscal](docs/FISCAL.md).
 
-- [x] Núcleo multiempresa, PDV, cardápio, estoque, financeiro
-- [x] Formação de preço, tabelas de preço e planilhas
-- [x] Orçamentos, pedidos de venda, entregas, WMS e transferências
-- [x] Fiscal pronto (NF-e, NFC-e, NFS-e) e DRE
-- [ ] Ligar a emissão fiscal no primeiro cliente
-- [x] WhatsApp com avisos e resposta automática (Evolution API)
-- [x] Assinatura recorrente com renovação automática (Asaas)
-- [x] Comprovante não fiscal e agenda de atendimentos
-- [ ] Migrar o WhatsApp para a API oficial quando houver volume
-- [ ] Integração com iFood e apps de entrega
-- [ ] Conciliação bancária por OFX
-- [ ] Lote e validade no estoque
-- [ ] Ordem de serviço com checklist e assinatura
-- [ ] App do entregador
+## Central de Ajuda
 
-## Documentação
+A Central de Ajuda é integrada ao frontend e disponibiliza conteúdo público por módulos, artigos, segmentos e catálogo de erros. O conteúdo é versionado junto ao código e publicado como parte do frontend; não depende de um CMS separado.
 
-| Documento                                        | Para quem                                       |
-| ------------------------------------------------ | ----------------------------------------------- |
-| [Guia do sistema](docs/GUIA-DO-SISTEMA.md)       | Quem usa: cada módulo explicado passo a passo   |
-| [Arquitetura](docs/ARQUITETURA.md)               | Quem desenvolve: decisões, camadas e dados      |
-| [Fiscal](docs/FISCAL.md)                         | Como a emissão de NF-e, NFC-e e NFS-e funciona  |
-| [Assinatura](docs/ASSINATURA.md)                 | Cobrança recorrente e renovação automática      |
-| [WhatsApp](docs/WHATSAPP.md)                     | Avisos de pedido e resposta automática          |
-| [Histórico de versões](CHANGELOG.md)             | O que mudou em cada versão                      |
+Detalhes técnicos: [Arquitetura da Central de Ajuda](docs/CENTRAL-DE-AJUDA.md).
 
-## Autor
+## Planos e licenciamento
 
-<table>
-<tr>
-<td><img src="https://github.com/allancorreaz.png" width="88" alt="Allan Corrêa" /></td>
-<td>
+O Gario possui planos com limites e módulos configuráveis. A plataforma aplica regras de licença e permissões no backend, e não apenas na apresentação do menu. Os módulos e limites comerciais podem ser ajustados pela administração da plataforma.
 
-**Allan Corrêa** — desenvolvedor backend.<br/>
-Projeto, arquitetura, banco de dados e produto.<br/>
-[GitHub](https://github.com/allancorreaz) · [LinkedIn](https://www.linkedin.com/in/allandemelocorrea-45875016a) ·
-[Portfólio](https://www.contatoallancorrea.com.br)
+Para valores, condições e disponibilidade atualizados, consulte o canal comercial oficial.
 
-</td>
-</tr>
-</table>
+## Documentação técnica
+
+| Documento | Conteúdo |
+| --- | --- |
+| [Guia do sistema](docs/GUIA-DO-SISTEMA.md) | Orientações de uso dos módulos e processos. |
+| [Arquitetura](docs/ARQUITETURA.md) | Componentes, camadas, tenancy, segurança e dados. |
+| [Central de Ajuda](docs/CENTRAL-DE-AJUDA.md) | Implementação, conteúdo, busca, publicação e manutenção da ajuda. |
+| [Fiscal](docs/FISCAL.md) | Escopo, validações e pré-requisitos de emissão. |
+| [Assinaturas](docs/ASSINATURA.md) | Conceitos do ciclo de cobrança e licenciamento. |
+| [WhatsApp](docs/WHATSAPP.md) | Recursos e limites da integração de mensagens. |
+
+## CTRL+3 e contato
+
+O Gario ERP é desenvolvido pela **CTRL+3**.
+
+- Site: [ctrl3.com.br](https://ctrl3.com.br)
+- E-mail: [contato@ctrl3.com.br](mailto:contato@ctrl3.com.br)
+- WhatsApp: [+55 21 2941-0844](https://wa.me/552129410844)
+- GitHub: [allancorreaz](https://github.com/allancorreaz)
 
 ---
 
-<sub>© Allan Corrêa. Produto proprietário: este repositório reúne apresentação, documentação e
-imagens; o código-fonte é privado. Ilustrações geradas por código para o próprio projeto.</sub>
+<sub>© CTRL+3 — Gario ERP. Produto proprietário. Este repositório contém documentação e materiais públicos; o código-fonte e as configurações privadas não são distribuídos aqui.</sub>

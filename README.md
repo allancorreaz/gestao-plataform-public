@@ -1,228 +1,133 @@
 <div align="center">
 
-<img src="docs/img/logo.svg" width="80" alt="Gario ERP" />
+<img src="docs/img/banner-ctrl3.png" alt="Gario ERP — uma plataforma CTRL+3" width="100%" />
 
 # Gario ERP
 
-### Gestão integrada para pequenos negócios.
+### Venda, estoque e caixa falando a mesma língua.
 
-ERP SaaS **multiempresa**, **modular** e **multissegmento** para alimentação, varejo, materiais de construção, prestadores de serviço e comércio em geral. Um núcleo compartilhado adapta menus, termos e identidade visual ao segmento de cada empresa.
+ERP **multiempresa**, **modular** e **multissegmento** para alimentação, autopeças, varejo e mercado, depósito e material de construção, serviços e qualquer negócio que venda produtos ou serviços — desenvolvido pela **CTRL+3**.
 
-[![Acessar o Gario](https://img.shields.io/badge/▶%20acessar%20o%20Gario-gestao--plataform.pages.dev-0E3B2E?style=for-the-badge)](https://gestao-plataform.pages.dev)
-[![CTRL+3](https://img.shields.io/badge/desenvolvido%20por-CTRL%2B3-111827?style=for-the-badge)](https://ctrl3.com.br)
+[![Acessar o Gario](https://img.shields.io/badge/▶%20conhecer%20o%20Gario-gestao--plataform.pages.dev-101820?style=for-the-badge&labelColor=00D6C9)](https://gestao-plataform.pages.dev)
+[![Pedir proposta](https://img.shields.io/badge/pedir%20proposta-proposta%40ctrl3.com.br-00D6C9?style=for-the-badge&labelColor=101820)](mailto:proposta@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-falar%20com%20a%20CTRL%2B3-101820?style=for-the-badge&labelColor=00D6C9)](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
 
-![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-RLS-4169e1?logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Backend-3ecf8e?logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-Pages-f38020?logo=cloudflare&logoColor=white)
+![React](https://img.shields.io/badge/React-19-101820?logo=react&logoColor=00D6C9)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-101820?logo=typescript&logoColor=00D6C9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-RLS-101820?logo=postgresql&logoColor=00D6C9)
+![Supabase](https://img.shields.io/badge/Supabase-Backend-101820?logo=supabase&logoColor=00D6C9)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-Pages-101820?logo=cloudflare&logoColor=00D6C9)
 
-<img src="docs/img/painel.png" alt="Painel do Gario ERP" width="100%" />
+<img src="docs/img/landing-ctrl3.png" alt="Página inicial do Gario ERP com a identidade CTRL+3" width="100%" />
 
 </div>
 
-> **Documentação pública do produto.** Este repositório reúne apresentação, guias, arquitetura em nível técnico e imagens demonstrativas. O código-fonte e as configurações privadas de produção não fazem parte deste repositório.
+> **Documentação pública do produto.** Este repositório reúne apresentação, guias, arquitetura em nível técnico e imagens do sistema. O código-fonte e as configurações privadas de produção não fazem parte deste repositório. As capturas são da versão atual no ar, com dados de demonstração fictícios.
 
 ---
 
-## Sumário
+## Por que o Gario?
 
-- [Sobre o Gario](#sobre-o-gario)
-- [O que o sistema oferece](#o-que-o-sistema-oferece)
-- [Segmentos atendidos](#segmentos-atendidos)
-- [Experiência e telas](#experiência-e-telas)
-- [Arquitetura](#arquitetura)
-- [Tecnologias](#tecnologias)
-- [Multiempresa e segurança](#multiempresa-e-segurança)
-- [Módulos](#módulos)
-- [Integrações](#integrações)
-- [Fiscal](#fiscal)
-- [Central de Ajuda](#central-de-ajuda)
-- [Planos e licenciamento](#planos-e-licenciamento)
-- [Documentação técnica](#documentação-técnica)
-- [CTRL+3 e contato](#ctrl3-e-contato)
+Pequeno negócio não precisa de um sistema feito para indústria grande — precisa que **a venda registrada uma vez atualize tudo**: estoque pela ficha técnica, financeiro com a taxa e o prazo da maquininha, painel, DRE e auditoria. É isso que o Gario faz, com a linguagem e o menu do seu segmento.
 
----
+- **Menos cliques no balcão:** busca rápida de produtos e peças, PDV direto e orçamento que vira pedido sem redigitar.
+- **Controle de verdade:** quem pode dar desconto, quem alterou o quê e quando — auditoria com antes/depois em todas as tabelas.
+- **Preço sob controle:** formação de preço por custo, frete, impostos e margem; tabelas comerciais com validade e faixa por quantidade.
+- **Estoque que fecha:** saldo, reservado, comprado, disponível e previsto, com depósitos endereçados (WMS) e conferência na entrada e na saída.
+- **Fiscal preparado:** NF-e, NFC-e e NFS-e com validações contra rejeições comuns, fila de emissão e numeração sem buracos (ativação por empresa, com certificado e homologação).
+- **Cresce com você:** módulos por segmento e por plano, várias empresas e filiais no mesmo ambiente, acesso pelo celular como aplicativo (PWA) e teste acompanhado, sem instalar nada.
 
-## Sobre o Gario
+## Fluxos que trabalham por você
 
-O Gario ERP foi concebido para organizar a operação de pequenos negócios sem impor a complexidade de sistemas voltados a grandes indústrias. Reúne vendas, estoque, compras, financeiro, gestão comercial, atendimento e rotinas administrativas em uma plataforma web.
-
-A proposta é reduzir retrabalho: uma operação registrada no sistema alimenta os módulos relacionados. A conclusão de uma venda, por exemplo, pode refletir no estoque, no financeiro, nos indicadores e na auditoria conforme as regras configuradas para a empresa.
-
-O produto utiliza uma arquitetura única com módulos e experiências ajustados ao contexto de cada segmento.
-
-## O que o sistema oferece
-
-| Área | Recursos |
+| Fluxo | Como funciona |
 | --- | --- |
-| **Vendas e PDV** | Registro de vendas, pedidos, adicionais, tabelas de preço, formas de pagamento, caixa e impressão de comprovantes. |
-| **Comercial** | Orçamentos, pré-pedidos, pedidos de venda, negociação controlada por permissões, documentos em PDF e reserva de estoque. |
-| **Estoque e compras** | Produtos, ficha técnica, custo médio, compras, saldos, depósitos, endereçamento, inventário e transferências. |
-| **Preços** | Composição de custos, cálculo por markup ou margem desejada, tabelas comerciais e atualização de preços. |
-| **Financeiro** | Contas a pagar e receber, baixas, fluxo de caixa, taxas de pagamento e demonstrativo de resultado (DRE). |
-| **Entregas** | Ordens de entrega, romaneios, etapas operacionais, responsável e informações para acompanhamento. |
-| **Fiscal** | Cadastro fiscal, classificação de produtos/serviços, validações e preparação de documentos NF-e, NFC-e e NFS-e. A emissão em produção depende da ativação e configuração do provedor para cada operação. |
-| **Cadastros** | Clientes, fornecedores, produtos, serviços, equipe e dados da empresa. |
-| **Gestão e controle** | Painéis, relatórios, auditoria, perfis de acesso, regras operacionais e licenciamento. |
-| **Experiência** | Interface responsiva, PWA instalável, temas por empresa, tours guiados e Central de Ajuda. |
+| **Orçamento → pedido → faturamento** | Orçamento vira pré-pedido e pedido de venda sem redigitar; preço vem da tabela, desconto tem limite por papel e o estoque fica reservado. PDF A4 e envio por WhatsApp com mensagem pronta. Faturamento em abas: ordem de entrega, NFC-e, NF-e e NFS-e numa tela só. |
+| **Venda no PDV** | Busca, adicionais, tabela de preço, formas de pagamento com taxa e prazo, parcelamento por bandeira, crédito do cliente, devolução e troca com vale-troca, impressão 80 mm. |
+| **Caixa sob controle** | Quem abre e fecha, limite de sangria, **fechamento cego** e diferença justificada; no restaurante, mapa de mesas e comandas. |
+| **Compra → conferência cega → estoque** | Pedido de compra total, parcial ou com corte; recebimento com **conferência cega** (quem confere não vê a quantidade esperada), divergências registradas, nota de entrada pelo XML e entrada no depósito endereçado. |
+| **WMS e depósitos** | Endereçamento rua-prédio-nível, transferências entre depósitos, filiais e empresas, inventário por contagem e movimentações rastreadas — estoque só muda por movimentação. |
+| **Entrega** | Ordem de entrega a partir da venda ou do pedido, romaneio com assinatura, etapas (carregando, em rota, entregue), valor a cobrar na rua e link do mapa. |
+| **Financeiro** | Contas a pagar e receber com valor líquido, baixas, fluxo de caixa e **DRE** com análise vertical, comparação, ponto de equilíbrio e últimos 6 meses. Meta do mês com projeção e alertas do que precisa de atenção. |
+| **Cotação com fornecedores** | Cotação enviada por portal público e e-mail em nome da sua empresa, com revisão antes do envio e comparação das respostas. |
+| **Fiscal** | Emitente com consulta de CNPJ, classificação NCM/CEST/CFOP/CST-CSOSN, rascunho validado, fila, cancelamento e adaptador de emissão. |
+| **Cobrança e crédito** | Venda a prazo com limite por cliente, recebimento parcial, cobrança pronta no WhatsApp, histórico de crédito, autorização de superior, faturamento agrupado e fila de negativação (SPC/Serasa) com exportação. |
+| **Garantias** | Controle de garantias separado do ERP e integrado à plataforma, com garantia aberta pela venda e prazo conferido: veja o [Gario Garantias](https://github.com/allancorreaz/Gario-garantias). |
 
-## Segmentos atendidos
+## Módulos por segmento
 
-O Gario compartilha o mesmo núcleo de negócio e adapta vocabulário, navegação e recursos apresentados:
+O mesmo núcleo, com vocabulário, menu e identidade de cada segmento — cada negócio vê só o que usa:
 
-| Segmento | Exemplos de uso |
+| Segmento | O que ganha |
 | --- | --- |
-| **Alimentação** | Pedidos, mesas, cardápio digital, cozinha, ficha técnica e entregas. |
-| **Varejo** | PDV, produtos, clientes, estoque, tabelas de preço e pagamentos. |
-| **Material de construção** | Orçamentos, pedidos de venda, depósitos, endereçamento e entregas. |
-| **Serviços** | Atendimentos, clientes, orçamentos e rotinas financeiras/fiscais aplicáveis. |
-| **Comércio em geral** | Operação comercial e administrativa com módulos conforme a necessidade. |
+| **Alimentação** | Pedidos em tempo real, mesas e comandas, cardápio digital com QR Code e Pix, cozinha (KDS), ficha técnica, adicionais, WhatsApp que avisa sozinho e entregas. |
+| **Autopeças, varejo e mercado** | PDV rápido, busca de peças e catálogos num lugar só para o balcão vender com menos cliques, tabelas de preço, crédito do cliente, garantias e fidelidade. |
+| **Depósito e material de construção** | Orçamentos grandes sem retrabalho, depósitos e endereçamento, romaneio, entrega com valor a cobrar e cotação com fornecedores. |
+| **Serviços** | Atendimentos, orçamentos, clientes, financeiro e fiscal aplicáveis à operação. |
+| **Outro negócio** | Comercial, estoque, financeiro e gestão com os módulos que a sua operação usa — nada de tela que não serve. |
 
-## Experiência e telas
+## Telas
 
-| Painel | Produtos e estoque |
+| Página inicial (identidade CTRL+3) | Acesso |
 | --- | --- |
-| <img src="docs/img/painel.png" alt="Painel" /> | <img src="docs/img/produtos.png" alt="Produtos" /> |
-| **Formação de preço** | **Orçamento** |
-| <img src="docs/img/precos.png" alt="Formação de preço" /> | <img src="docs/img/orcamento.png" alt="Orçamento" /> |
+| <img src="docs/img/landing-ctrl3.png" alt="Página inicial do Gario ERP" /> | <img src="docs/img/login-ctrl3.png" alt="Tela de acesso do Gario ERP" /> |
 
-<p align="center"><img src="docs/img/cardapio.png" alt="Cardápio digital" width="300" /></p>
+Capturas reais da versão atual em [gestao-plataform.pages.dev](https://gestao-plataform.pages.dev), com dados de demonstração fictícios.
 
-As imagens demonstrativas utilizam dados fictícios. Não representam dados de clientes ou ambientes reais.
+## Diferenciais
 
-## Arquitetura
+- **Regras no banco, não na tela.** Preço, estoque, financeiro, transições de status, numeração fiscal e limites de desconto são validados no PostgreSQL (RLS + funções). Ocultar um botão nunca é o controle de segurança.
+- **Multiempresa de verdade.** Isolamento por empresa, papéis por pessoa (proprietário, administrador, gerente, caixa, cozinha, atendente) e permissões por módulo.
+- **Auditoria completa.** Inserções, alterações e exclusões com autor e antes/depois.
+- **Planilha sem dor.** Importação de produtos, preços, custos, estoque e classificação fiscal em `.xlsx`, com erro por linha sem travar o resto — e exportação para reimportar.
+- **Portabilidade.** Exportação contábil e portabilidade dos seus dados em ZIP: seus dados são seus.
+- **Ajuda dentro do sistema.** Central de Ajuda por módulo e segmento, tour guiado e botão de ajuda em cada tela.
+- **Identidade CTRL+3.** Visual grafite (`#101820`) e turquesa (`#00D6C9`), rápido no computador e no celular, instalável como aplicativo.
 
-O Gario é implementado como um **monólito modular**: uma aplicação web organizada por domínios funcionais, com backend PostgreSQL e serviços gerenciados. Essa abordagem mantém a operação e a implantação simples sem misturar as responsabilidades internas dos módulos.
+## Arquitetura e tecnologias
+
+Monólito modular: aplicação web organizada por domínios, backend PostgreSQL com serviços gerenciados.
 
 ```mermaid
 flowchart LR
   U[Usuário / Navegador] --> WEB[React SPA / PWA]
   WEB -->|Supabase client| API[Supabase APIs]
-  WEB -->|RPC| DB[(PostgreSQL)]
+  WEB -->|RPC| DB[(PostgreSQL + RLS)]
   API --> DB
-  DB --> RLS[Políticas RLS]
   DB --> RT[Realtime]
-  WEB --> ST[Supabase Storage]
   EF[Edge Functions] --> DB
   EF -->|HTTPS quando configurado| EXT[Provedores externos]
-  GH[GitHub Actions] -->|validação e migrations| DB
-  GH -->|build e publicação| CF[Cloudflare Pages]
-  CF --> WEB
+  CF[Cloudflare Pages] --> WEB
 ```
-
-### Organização por camadas
-
-- **Interface:** React, rotas, componentes, formulários e experiência responsiva.
-- **Domínios:** módulos separados por responsabilidade, como vendas, produtos, estoque, financeiro, fiscal e administração.
-- **Serviços de aplicação:** camada de acesso aos dados e integração com os serviços do backend.
-- **Banco de dados:** PostgreSQL, migrations versionadas, funções SQL e políticas de segurança.
-- **Funções server-side:** Supabase Edge Functions para operações que precisam de execução no servidor e comunicação com provedores.
-- **Entrega:** pipeline de validação e build; frontend distribuído pelo Cloudflare Pages.
-
-Mais detalhes: [Arquitetura do sistema](docs/ARQUITETURA.md).
-
-## Tecnologias
 
 | Camada | Tecnologias |
 | --- | --- |
-| Frontend | React 19, TypeScript, Vite 8 |
-| Interface | Tailwind CSS v4, componentes no padrão shadcn/ui e lucide-react |
-| Estado e dados | TanStack Query, React Router |
-| Formulários e validação | React Hook Form e Zod |
-| Banco de dados | PostgreSQL gerenciado pelo Supabase |
-| Segurança de dados | Row Level Security (RLS), funções SQL e triggers |
+| Frontend | React 19, TypeScript strict, Vite |
+| Interface | Tailwind CSS, componentes no padrão shadcn/ui, lucide-react |
+| Estado e dados | TanStack Query, React Router, React Hook Form + Zod |
+| Banco de dados | PostgreSQL (Supabase) com Row Level Security |
 | Backend gerenciado | Supabase Auth, Realtime, Storage e Edge Functions |
 | Hospedagem web | Cloudflare Pages |
-| CI/CD | GitHub Actions |
-| Testes | Vitest e PGlite; Playwright para automação de navegador e capturas |
+| Testes | Vitest e PGlite (Postgres em memória, testando RLS e regras de verdade) |
 
-## Multiempresa e segurança
+Mais detalhes: [Arquitetura](docs/ARQUITETURA.md) · [Guia do sistema](docs/GUIA-DO-SISTEMA.md) · [Fiscal](docs/FISCAL.md) · [Central de Ajuda](docs/CENTRAL-DE-AJUDA.md) · [Assinaturas](docs/ASSINATURA.md) · [WhatsApp](docs/WHATSAPP.md) · [Histórico público](CHANGELOG.md)
 
-O sistema foi estruturado para atender várias empresas com separação lógica dos dados.
+## Fiscal, com honestidade
 
-- **Isolamento por empresa:** políticas RLS controlam o acesso aos registros vinculados a cada empresa.
-- **Vínculo e permissões:** usuários podem participar de empresas com perfis e permissões diferentes.
-- **Autorização no backend:** regras importantes são verificadas no banco; ocultar um botão na interface não é considerado controle de segurança suficiente.
-- **Integridade operacional:** funções e triggers protegem transições, saldos e relacionamentos entre registros.
-- **Auditoria:** operações relevantes registram autoria e histórico de alterações.
-- **Credenciais:** segredos de provedores devem permanecer no ambiente server-side; não são publicados neste repositório.
+O módulo fiscal organiza emitente, destinatários, itens, classificação tributária e validações antes da transmissão, contemplando NF-e, NFC-e e NFS-e. A emissão em produção de cada empresa depende de certificado digital, credenciais do provedor, parâmetros tributários confirmados pelo contador e homologação — a CTRL+3 acompanha essa ativação com você.
 
-A segurança efetiva depende da manutenção das políticas, funções, permissões e configurações do ambiente de produção.
+## Planos
 
-## Módulos
+Planos com módulos e limites configuráveis por empresa — do negócio que está começando à operação com depósitos, fiscal e várias lojas. **Os valores não ficam nesta página**: cada proposta considera segmento, módulos e tamanho da operação, para você não pagar por tela que não usa.
 
-Os módulos são organizados por domínio e podem ser disponibilizados conforme o plano e as permissões da empresa:
+## Peça uma proposta
 
-- Painel e indicadores
-- Vendas, PDV e pedidos
-- Cozinha e cardápio digital
-- Produtos, serviços e clientes
-- Preços e tabelas comerciais
-- Estoque, compras, depósitos e inventário
-- Orçamentos, pedidos de venda e entregas
-- Financeiro, fluxo de caixa e DRE
-- Fiscal
-- Equipe, perfis, configurações e auditoria
-- Administração da plataforma
-- Central de Ajuda
+Quer ver o Gario funcionando com a cara do seu negócio?
 
-A disponibilidade pode variar de acordo com o plano contratado, a configuração da empresa e o segmento.
-
-## Integrações
-
-O produto utiliza integrações externas para complementar serviços específicos. A disponibilidade depende da configuração e das credenciais válidas no ambiente de cada implantação.
-
-| Serviço / tecnologia | Finalidade |
-| --- | --- |
-| **Supabase** | Banco de dados, autenticação, armazenamento, funções e atualizações em tempo real. |
-| **Cloudflare Pages** | Hospedagem e distribuição do frontend. |
-| **Asaas** | Integração de cobrança e assinatura da plataforma, quando habilitada. |
-| **Focus NFe** | Adaptador previsto para comunicação de emissão fiscal. A ativação em produção exige configuração e homologação. |
-| **ViaCEP** | Consulta de endereços por CEP. |
-| **BrasilAPI** | Consulta de dados cadastrais de CNPJ. |
-| **GitHub Actions** | Automação de validações e rotinas de entrega. |
-
-## Fiscal
-
-O módulo fiscal organiza dados do emitente, destinatários, itens, classificação tributária e validações antes da transmissão. O escopo contempla NF-e, NFC-e e NFS-e.
-
-**Importante:** possuir telas, estrutura de dados e validações fiscais não significa que a emissão esteja automaticamente habilitada para qualquer empresa. A operação real depende de certificado digital, credenciais, parâmetros tributários, provedor, ambiente de homologação e autorização dos órgãos competentes. A classificação fiscal deve ser confirmada pelo responsável contábil/fiscal da empresa.
-
-Consulte [Documentação fiscal](docs/FISCAL.md).
-
-## Central de Ajuda
-
-A Central de Ajuda é integrada ao frontend e disponibiliza conteúdo público por módulos, artigos, segmentos e catálogo de erros. O conteúdo é versionado junto ao código e publicado como parte do frontend; não depende de um CMS separado.
-
-Detalhes técnicos: [Arquitetura da Central de Ajuda](docs/CENTRAL-DE-AJUDA.md).
-
-## Planos e licenciamento
-
-O Gario possui planos com limites e módulos configuráveis. A plataforma aplica regras de licença e permissões no backend, e não apenas na apresentação do menu. Os módulos e limites comerciais podem ser ajustados pela administração da plataforma.
-
-Para valores, condições e disponibilidade atualizados, consulte o canal comercial oficial.
-
-## Documentação técnica
-
-| Documento | Conteúdo |
-| --- | --- |
-| [Guia do sistema](docs/GUIA-DO-SISTEMA.md) | Orientações de uso dos módulos e processos. |
-| [Arquitetura](docs/ARQUITETURA.md) | Componentes, camadas, tenancy, segurança e dados. |
-| [Central de Ajuda](docs/CENTRAL-DE-AJUDA.md) | Implementação, conteúdo, busca, publicação e manutenção da ajuda. |
-| [Fiscal](docs/FISCAL.md) | Escopo, validações e pré-requisitos de emissão. |
-| [Assinaturas](docs/ASSINATURA.md) | Conceitos do ciclo de cobrança e licenciamento. |
-| [WhatsApp](docs/WHATSAPP.md) | Recursos e limites da integração de mensagens. |
-| [Histórico público](CHANGELOG.md) | Marcos e atualizações relevantes do produto. |
-
-## CTRL+3 e contato
-
-O Gario ERP é desenvolvido pela **CTRL+3**.
-
-- Site: [ctrl3.com.br](https://ctrl3.com.br)
-- E-mail: [contato@ctrl3.com.br](mailto:contato@ctrl3.com.br)
-- WhatsApp: [+55 21 2941-0844](https://wa.me/552129410844)
-- GitHub: [allancorreaz](https://github.com/allancorreaz)
+- **E-mail:** [proposta@ctrl3.com.br](mailto:proposta@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
+- **WhatsApp:** [+55 21 2941-0844](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
+- **Site da CTRL+3:** [ctrl3.com.br](https://ctrl3.com.br)
+- **Conhecer o sistema:** [gestao-plataform.pages.dev](https://gestao-plataform.pages.dev)
+- **Módulo de garantias:** [github.com/allancorreaz/Gario-garantias](https://github.com/allancorreaz/Gario-garantias)
 
 ---
 

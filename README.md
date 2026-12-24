@@ -9,7 +9,7 @@
 ERP **multiempresa**, **modular** e **multissegmento** para alimentação, autopeças, varejo e mercado, depósito e material de construção, serviços e qualquer negócio que venda produtos ou serviços — desenvolvido pela **CTRL+3**.
 
 [![Acessar o Gario](https://img.shields.io/badge/▶%20conhecer%20o%20Gario-garioerp.ctrl3.com.br-101820?style=for-the-badge&labelColor=00D6C9)](https://garioerp.ctrl3.com.br)
-[![Pedir proposta](https://img.shields.io/badge/pedir%20proposta-proposta%40ctrl3.com.br-00D6C9?style=for-the-badge&labelColor=101820)](mailto:proposta@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
+[![Pedir proposta](https://img.shields.io/badge/pedir%20proposta-contato%40ctrl3.com.br-00D6C9?style=for-the-badge&labelColor=101820)](mailto:contato@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-falar%20com%20a%20CTRL%2B3-101820?style=for-the-badge&labelColor=00D6C9)](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
 
 ![React](https://img.shields.io/badge/React-19-101820?logo=react&logoColor=00D6C9)
@@ -123,7 +123,7 @@ Planos com módulos e limites configuráveis por empresa — do negócio que est
 
 Quer ver o Gario funcionando com a cara do seu negócio?
 
-- **E-mail:** [proposta@ctrl3.com.br](mailto:proposta@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
+- **E-mail:** [contato@ctrl3.com.br](mailto:contato@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
 - **WhatsApp:** [+55 21 2941-0844](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
 - **Site da CTRL+3:** [ctrl3.com.br](https://ctrl3.com.br)
 - **Conhecer o sistema:** [garioerp.ctrl3.com.br](https://garioerp.ctrl3.com.br)

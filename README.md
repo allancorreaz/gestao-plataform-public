@@ -8,7 +8,7 @@
 
 ERP **multiempresa**, **modular** e **multissegmento** para alimentação, autopeças, varejo e mercado, depósito e material de construção, serviços e qualquer negócio que venda produtos ou serviços — desenvolvido pela **CTRL+3**.
 
-[![Acessar o Gario](https://img.shields.io/badge/▶%20conhecer%20o%20Gario-gestao--plataform.pages.dev-101820?style=for-the-badge&labelColor=00D6C9)](https://gestao-plataform.pages.dev)
+[![Acessar o Gario](https://img.shields.io/badge/▶%20conhecer%20o%20Gario-garioerp.ctrl3.com.br-101820?style=for-the-badge&labelColor=00D6C9)](https://garioerp.ctrl3.com.br)
 [![Pedir proposta](https://img.shields.io/badge/pedir%20proposta-proposta%40ctrl3.com.br-00D6C9?style=for-the-badge&labelColor=101820)](mailto:proposta@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-falar%20com%20a%20CTRL%2B3-101820?style=for-the-badge&labelColor=00D6C9)](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
 
@@ -71,7 +71,7 @@ O mesmo núcleo, com vocabulário, menu e identidade de cada segmento — cada n
 | --- | --- |
 | <img src="docs/img/landing-ctrl3.png" alt="Página inicial do Gario ERP" /> | <img src="docs/img/login-ctrl3.png" alt="Tela de acesso do Gario ERP" /> |
 
-Capturas reais da versão atual em [gestao-plataform.pages.dev](https://gestao-plataform.pages.dev), com dados de demonstração fictícios.
+Capturas reais da versão atual em [garioerp.ctrl3.com.br](https://garioerp.ctrl3.com.br), com dados de demonstração fictícios.
 
 ## Diferenciais
 
@@ -126,7 +126,7 @@ Quer ver o Gario funcionando com a cara do seu negócio?
 - **E-mail:** [proposta@ctrl3.com.br](mailto:proposta@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
 - **WhatsApp:** [+55 21 2941-0844](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
 - **Site da CTRL+3:** [ctrl3.com.br](https://ctrl3.com.br)
-- **Conhecer o sistema:** [gestao-plataform.pages.dev](https://gestao-plataform.pages.dev)
+- **Conhecer o sistema:** [garioerp.ctrl3.com.br](https://garioerp.ctrl3.com.br)
 - **Módulo de garantias:** [github.com/allancorreaz/Gario-garantias](https://github.com/allancorreaz/Gario-garantias)
 
 ---

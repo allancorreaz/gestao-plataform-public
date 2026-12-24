@@ -8,6 +8,8 @@
 
 ERP **multiempresa**, **modular** e **multissegmento** para alimentação, autopeças, varejo e mercado, depósito e material de construção, serviços e qualquer negócio que venda produtos ou serviços — desenvolvido pela **CTRL+3**.
 
+> 🚧 **Em desenvolvimento** — o Gario ERP ainda está em desenvolvimento e homologação, sem lançamento comercial. Contato: contato@ctrl3.com.br
+
 [![Acessar o Gario](https://img.shields.io/badge/▶%20conhecer%20o%20Gario-garioerp.ctrl3.com.br-101820?style=for-the-badge&labelColor=00D6C9)](https://garioerp.ctrl3.com.br)
 [![Pedir proposta](https://img.shields.io/badge/pedir%20proposta-contato%40ctrl3.com.br-00D6C9?style=for-the-badge&labelColor=101820)](mailto:contato@ctrl3.com.br?subject=Quero%20uma%20proposta%20do%20Gario%20ERP)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-falar%20com%20a%20CTRL%2B3-101820?style=for-the-badge&labelColor=00D6C9)](https://wa.me/552129410844?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gario%20ERP.)
